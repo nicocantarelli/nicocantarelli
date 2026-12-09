@@ -10,7 +10,7 @@ Co-founded and ran [Lumios Digital](https://dribbble.com/lumiosdigital) (2023–
 
 ## Apps
 
-**[Concordia: Discount Control](https://github.com/nicocantarelli/concordia-app)** · [useconcordia.com](https://useconcordia.com)
+**[Concordia: Discount Control](https://github.com/nicocantarelli/concordia-app)** · [Shopify App Store](https://apps.shopify.com/concordia-discount-control) · [useconcordia.com](https://useconcordia.com)
 My own Shopify app for stores that run a lot of discounts: an inventory of every code, automatic and app discount, guardrails that flag conflicts before they reach checkout, bulk changes with undo, and sale campaigns across markets and currencies. Embedded app with Polaris web components, a theme app extension for storefront sale prices, and Cloudflare Workers.
 
 **[Baudie Gifts & Deals](https://github.com/nicocantarelli/baudie-discounts)**
