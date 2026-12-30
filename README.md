@@ -6,7 +6,7 @@ Currently a Shopify developer at [Inflection Growth](https://inflection-growth.c
 
 Co-founded and ran [Lumios Digital](https://dribbble.com/lumiosdigital) (2023–2026), a small studio that shipped 50+ production sites and products for international clients. Most of the repos here are that work. Remote from San Juan, Argentina.
 
-[nicocantarelli.com](https://nicocantarelli.com) · [necantarelli@gmail.com](mailto:necantarelli@gmail.com) · [LinkedIn](https://linkedin.com/in/nicolascantarelli)
+[nicocantarelli.com](https://nicocantarelli.com) · [hello@nicocantarelli.com](mailto:hello@nicocantarelli.com) · [LinkedIn](https://linkedin.com/in/nicolascantarelli)
 
 ## Apps
 
